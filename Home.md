@@ -1,0 +1,9 @@
+This repository contains the implementation of the [TEAM 30](http://www.compumag.org/jsite/images/stories/TEAM/problem30a.pdf) benchmark.
+
+The equations we are considering is:
+
+<img src="https://latex.codecogs.com/gif.latex?\bg_black&space;\left.\begin{array}{c}&space;\nabla&space;\times&space;\mathbf{H}&space;=&space;\mathbf{J}&space;\\&space;\nabla&space;\times&space;\mathbf{E}&space;=&space;-\frac{\partial&space;\mathbf{B}}{\partial&space;t}\\&space;\nabla&space;\cdot&space;\mathbf{B}&space;=&space;0\\&space;\nabla&space;\cdot&space;\mathbf{J}&space;=&space;0&space;\end{array}&space;\right\}\quad\text{in&space;}&space;\Omega_c\\&space;~~~~~~~\left.\begin{array}{c}&space;\nabla&space;\times&space;\mathbf{H}&space;=&space;\mathbf{J_0}\\&space;\nabla&space;\cdot&space;\mathbf{B}&space;=&space;0&space;\end{array}&space;\right\}\quad\text{in&space;}&space;\Omega_n" title="\left.\begin{array}{c} \nabla \times \mathbf{H} = \mathbf{J} \\ \nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}\\ \nabla \cdot \mathbf{B} = 0\\ \nabla \cdot \mathbf{J} = 0 \end{array} \right\}\quad\text{in } \Omega_c\\ ~~~~~~~\left.\begin{array}{c} \nabla \times \mathbf{H} = \mathbf{J_0}\\ \nabla \cdot \mathbf{B} = 0 \end{array} \right\}\quad\text{in } \Omega_n" />
+
+where
+
+<img src="https://latex.codecogs.com/gif.latex?\bg_black&space;\begin{array}{c}&space;\mathbf{B}=\mu&space;\mathbf{H}&space;\\&space;~~~~~~~\mathbf{J}=\sigma&space;\mathbf{E}&plus;\mathbf{J}_{0}&space;\\&space;\mathbf{D}=\varepsilon&space;\mathbf{E}&space;\end{array}" title="\begin{array}{c} \mathbf{B}=\mu \mathbf{H} \\ ~~~~~~~\mathbf{J}=\sigma \mathbf{E}+\mathbf{J}_{0} \\ \mathbf{D}=\varepsilon \mathbf{E} \end{array}" />
